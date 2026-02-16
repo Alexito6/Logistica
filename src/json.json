@@ -1,0 +1,60 @@
+{
+  "Envios": [
+    {
+      "ID": "ENV123456",
+      "codigoSeguimiento": "TRK987654321",
+      "destinatario": "Juan Pérez",
+      "peso": 2.5,
+      "dimensiones": {
+        "alto": 30,
+        "ancho": 20,
+        "largo": 15
+      },
+      "Eventos": [
+        {
+          "ubicacion": "Madrid, España",
+          "estado": "En tránsito",
+          "timestamp": "2026-02-16T09:30:00Z"
+        },
+        {
+          "ubicacion": "Barcelona, España",
+          "estado": "En tránsito",
+          "timestamp": "2026-02-17T14:45:00Z"
+        },
+        {
+          "ubicacion": "Barcelona, España",
+          "estado": "Entregado",
+          "timestamp": "2026-02-18T11:10:00Z"
+        }
+      ]
+    },
+    {
+      "ID": "ENV654321",
+      "codigoSeguimiento": "TRK123456789",
+      "destinatario": "María González",
+      "peso": 1.2,
+      "dimensiones": {
+        "alto": 10,
+        "ancho": 15,
+        "largo": 25
+      },
+      "Eventos": [
+        {
+          "ubicacion": "Sevilla, España",
+          "estado": "En tránsito",
+          "timestamp": "2026-02-15T08:00:00Z"
+        },
+        {
+          "ubicacion": "Valencia, España",
+          "estado": "Incidencia",
+          "timestamp": "2026-02-16T12:30:00Z"
+        },
+        {
+          "ubicacion": "Valencia, España",
+          "estado": "Entregado",
+          "timestamp": "2026-02-17T16:45:00Z"
+        }
+      ]
+    }
+  ]
+}
